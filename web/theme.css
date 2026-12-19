@@ -1,29 +1,58 @@
 :root {
-  --page: #f3f3f8;
-  --ink: #20243e;
-  --muted: #676b7f;
-  --line: #dddded;
-  --wash: #f0f0fb;
-  --field: #fcfcff;
-  --accent: #4a52a0;
-  --button: #29305e;
-  --buttonText: #fff;
-  --hero: #121b35;
-  --glow: #f5c27e;
-  --light: #fff3df;
+  --danger: #ffad97;
+  --navLine: var(--line);
+  --page: #020b1b;
+  --ink: #fbf8f1;
+  --soft: #dde4f1;
+  --muted: #aebcd4;
+  --accent: #ffcd92;
+  --button: #ffd195;
+  --buttonText: #15233b;
+  --titleLight: #ffdba7;
+  --surface: #0b192eea;
+  --line: #c4daff33;
+  --field: #bdd3fb13;
+  --wash: #a7c8f90d;
+  --glass: #16264283;
+  --veil: #040f2691;
+  --bloom: #fba75040;
+  --shade: #020b1e6b;
+  --dot: #79d7bb;
+  --actionRadius: 99px;
+  --round: 26px;
 }
-h1,
+
+.brand {
+  font-size: clamp(25px, 2.4vw, 36px);
+  letter-spacing: -0.04em;
+}
+h1 {
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  line-height: 1.23;
+}
+.kicker,
+.watch small,
+.wallet span {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
 .letter {
   font-family: 'Songti SC', STSong, serif;
-}
-.letter {
   font-size: 20px;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  border-left: 3px solid #eead65;
+  border-left: 2px solid var(--accent);
   padding-left: 18px;
 }
 .letter button {
   display: block;
   margin-top: 20px;
+}
+@media (min-width: 721px) and (min-aspect-ratio: 4/5) {
+  .plane {
+    width: max(103%, min(126%, 183svh));
+    right: 27.8%;
+    transform: translate3d(calc(28% + var(--mx, 0px)), calc(-50% + var(--my, 0px)), 0);
+  }
 }
