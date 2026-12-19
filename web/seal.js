@@ -20,14 +20,19 @@ export async function seal(text, unlock, online, api) {
   const bytes = sodium.crypto_box_seal(text, sodium.from_hex(key.slice(2)))
   return [unlock, 0, key, '0x' + sodium.to_hex(bytes)]
 }
-export async function open(r, api) {
+export async function open(r, api, t = (en) => en) {
   await sodium.ready
   const bytes = sodium.from_hex(r.payload.slice(2))
   if (+r.beacon) {
     try {
       return (await timelockDecrypt(Buffer.from(bytes).toString(), network)).toString()
     } catch {
-      throw Error('无法验证 drand 信标，请确认网络连接并稍后重试。')
+      throw Error(
+        t(
+          'Could not verify the drand beacon. Check your connection and try again.',
+          '无法验证 drand 信标，请确认网络连接并稍后重试。',
+        ),
+      )
     }
   }
   const { secret } = await api('release', r.id)

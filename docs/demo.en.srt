@@ -1,0 +1,51 @@
+1
+00:00:00,000 --> 00:00:04,792
+How can I prove I made a prediction without giving it away?
+
+2
+00:00:04,792 --> 00:00:09,167
+Let’s seal today’s prediction in a time capsule.
+
+3
+00:00:09,167 --> 00:00:13,750
+I think 30 students will come to the next workshop.
+
+4
+00:00:13,750 --> 00:00:18,250
+Set a 15-second delay and choose the drand timelock.
+
+5
+00:00:18,250 --> 00:00:23,417
+The browser encrypts the message and sends the ciphertext to the contract.
+
+6
+00:00:23,417 --> 00:00:27,958
+Xiaoman can see the title and the countdown.
+
+7
+00:00:27,958 --> 00:00:32,583
+She can copy the ciphertext, but it won’t tell her my guess.
+
+8
+00:00:32,583 --> 00:00:36,917
+Unlocking takes a piece of data that isn’t public yet, called a beacon.
+
+9
+00:00:36,917 --> 00:00:41,708
+Once the network publishes that round’s beacon, anyone can decrypt the letter.
+
+10
+00:00:41,708 --> 00:00:45,417
+Time’s up. Xiaoman clicks to decrypt and read.
+
+11
+00:00:45,417 --> 00:00:50,125
+There’s the original prediction. I wrote 30 students.
+
+12
+00:00:50,125 --> 00:00:54,167
+You can find the letter in the archive later.
+
+13
+00:00:54,167 --> 00:00:59,750
+Anyone can open it, even while the author is offline.

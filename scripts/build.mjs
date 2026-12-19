@@ -23,5 +23,5 @@ fs.writeFileSync(
     React.createElement(IconHourglassHigh, { size: 40, color: '#d99d5b', stroke: 2 }),
   ),
 )
-for (const file of ['scene.webp', 'display.woff2', 'latin.woff2'])
+for (const file of ['scene.webp', 'display.woff2', 'latin.woff2', 'roman.woff2', 'italic.woff2'])
   fs.copyFileSync('web/assets/' + file, 'dist/' + file)
