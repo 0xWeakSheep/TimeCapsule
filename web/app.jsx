@@ -115,7 +115,7 @@ mount(
     eyebrow: 'Time-locked letters',
     lines: ['把此刻，', '寄给未来'],
     cta: '写一封信',
-    duration: '00:41',
+    duration: '01:00',
     intro: '写下今天的预测、约定或祝福。让时间替你保守秘密，到约定的那一刻，再一起读。',
     create: 'seal',
     status: (r, n) => (r.unlock > n ? '封存中' : '可以阅读'),

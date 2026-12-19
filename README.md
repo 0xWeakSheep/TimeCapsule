@@ -2,7 +2,9 @@
 
 把预测提前封存。等指定轮次的 drand 信标发布，读者可直接在浏览器中验证信标、解密阅读。
 
-[新手指南](docs/guide.md) · [中文演示视频](docs/demo.mp4) · [讲解字幕](docs/demo.zh.srt) · [路演 PPT](docs/TimeCapsule.pptx)
+[新手指南](docs/guide.md) · [普通话演示 01:00](docs/demo.mp4) · [独立配音](docs/demo.zh.m4a) · [逐句字幕](docs/demo.zh.srt) · [路演 PPT](docs/TimeCapsule.pptx)
+
+点击首页的「中文演示」即可播放。MP4 已包含普通话合成配音和中文字幕，下载后可离线播放。
 
 ![时间锁加密信件的本地操作界面](docs/preview.png)
 
